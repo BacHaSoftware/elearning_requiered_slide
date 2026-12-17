@@ -1,7 +1,7 @@
 # -*- encoding: utf-8 -*-
 {
     'name': "Learning Sequence Control",
-    'version': '19.0.1.0',
+    'version': '20.0.1.0.0',
     'summary': 'Requirement on specific slide',
     'category': 'elearning',
     'description': """
@@ -24,8 +24,7 @@
     'assets': {
         'web.assets_frontend': [
             'bhs_elearning_required_slide/static/src/scss/required_slide.scss',
-            'bhs_elearning_required_slide/static/src/js/slides_slide_toggle_is_required.js',
-            'bhs_elearning_required_slide/static/src/js/slides_slide_prevent_learning.js',
+            'bhs_elearning_required_slide/static/src/js/required_slide_navigation.js',
         ]
     }
 }

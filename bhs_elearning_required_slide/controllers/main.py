@@ -16,21 +16,20 @@ from odoo.addons.website.models.ir_http import sitemap_qs2dom
 from odoo.addons.website_profile.controllers.main import WebsiteProfile
 from odoo.exceptions import AccessError, UserError
 from odoo.http import request
-from odoo.osv import expression
 
 _logger = logging.getLogger(__name__)
 
 
 class WebsiteSlides(WebsiteProfile):
 
-    @http.route('/slides/slide/toggle_is_required', type='json', auth='user', website=True)
+    @http.route('/slides/slide/toggle_is_required', type='jsonrpc', auth='user', website=True)
     def toggle_slide_required(self, slide_id):
         slide = request.env['slide.slide'].browse(int(slide_id))
         if slide.channel_id.can_publish:
             slide.is_required = not slide.is_required
         return slide.is_required
 
-    @http.route('/slides/slide/required_slide', type='json', auth='public', website=True)
+    @http.route('/slides/slide/required_slide', type='jsonrpc', auth='public', website=True)
     def get_required_slide(self, slide_id):
         slide = request.env['slide.slide'].sudo().browse(int(slide_id))
         channel_id = slide.channel_id
