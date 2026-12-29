@@ -53,9 +53,16 @@
 🌟 <code>Slide Requirement:</code>Require user to learn specific slide before able to learn next slides.
 
 <div align="left">
-    <div align="center"><code>Refuse applicant</code></div>
+    <div align="center"><code>Mark a slide as Required</code></div>
     <a href="https://github.com/BacHaSoftware/elearning_requiered_slide">
-        <img src="/bhs_elearning_required_slide/static/description/imgs/screen/require.png" alt="Setting">
+        <img src="/bhs_elearning_required_slide/static/description/imgs/screen/crop_1.png" alt="Setting">
+    </a>
+</div>
+
+<div align="left">
+    <div align="center"><code>Warning when the required slide is not completed</code></div>
+    <a href="https://github.com/BacHaSoftware/elearning_requiered_slide">
+        <img src="/bhs_elearning_required_slide/static/description/imgs/screen/crop_2.png" alt="Setting">
     </a>
 </div>
 
